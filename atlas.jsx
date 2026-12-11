@@ -1,6 +1,6 @@
 // ATLAS//QUIZ — Sporcle-style map quiz for Übersicht: type a name, the country lights up green.
 // Modes: WORLD (197 countries) · AF 54 · AS 48 · EU 46 · NA 23 · SA 12 · OC 14 · US (50 states).
-// Install: double-click install.command in this repo (https://github.com/SlicingReaper/atlas-quiz-widget).
+// Install: double-click install.command in this repo (https://github.com/aguashah/atlas-quiz-widget).
 // Map data: ~/Library/Application Support/STUDYTERM/atlas-data.json (Natural Earth via world-atlas, US Census via us-atlas)
 // Best scores: ~/Library/Application Support/STUDYTERM/atlas-best.json
 //
