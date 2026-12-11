@@ -1,5 +1,7 @@
 # ◍ ATLAS//QUIZ — name every country on the map
 
+**▶ [Play / try it live in your browser](https://slicingreaper.github.io/widgets/?w=atlas)**: the real widget code, no install.
+
 ![macOS](https://img.shields.io/badge/macOS-Übersicht-3ef0ff?style=flat-square&logo=apple&logoColor=white&labelColor=040914) ![Vibecoded](https://img.shields.io/badge/vibecoded-with%20Claude-ff5ad9?style=flat-square&labelColor=040914)
 
 A map quiz on your desktop, in the style of Sporcle's *Countries of the World*. The map is in front of you; type a name and that country **lights up green**. Name them all before the clock runs out. It's a 2-column widget (472 × 314) in the same retro-terminal look as the rest of the collection.
